@@ -1,0 +1,20 @@
+# Explicitly include project files that global gitignore rules might exclude
+!CLAUDE.md
+!.claude/
+!.claude/**
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / workspace files
+*.code-workspace
+.vscode/
+.idea/
+
+# Claude Code runtime files (generated during sessions, not for sharing)
+.claude/plans/
+.claude/settings.local.json
+
+# Memory files (personal, machine-specific)
+/root/.claude/
